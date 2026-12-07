@@ -322,7 +322,7 @@ export const PLANS_DATA = {
   },
   pricingNote:
     "Valores referenciales para empresas con un centro de trabajo. El valor definitivo puede variar según dotación, actividad económica, nivel de riesgo, cantidad de centros de trabajo y alcance requerido.",
-  billingNote: "Honorarios profesionales con boleta de honorarios. No aplica IVA. Permanencia mínima sugerida: 3 meses.",
+  billingNote: "Honorarios profesionales con boleta de honorarios. No aplica IVA. Permanencia mínima: 6 meses.",
 };
 
 export const ACCREDITATION_DATA = {
